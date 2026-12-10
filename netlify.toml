@@ -1,0 +1,20 @@
+[[redirects]]
+  from = "/portfolio"
+  to = "/portfolio.html"
+  status = 200
+
+[[redirects]]
+  from = "/portfolio.html"
+  to = "/portfolio"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/complete-portfolio"
+  to = "/portfolio"
+  status = 301
+
+[[redirects]]
+  from = "/complete-portfolio.html"
+  to = "/portfolio"
+  status = 301
